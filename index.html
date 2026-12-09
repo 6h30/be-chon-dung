@@ -379,10 +379,9 @@ function sceneIntro(){
   const W=1200,H=430,g=H-58;
   let o=homeBG(W,H,11);
   o+=bear({x:360,y:g,s:1.12,pose:'lead',cls:'bob'});
-  o+=mom({x:690,y:g+6,s:1.08,pose:'hug'});
-  o+=rabbit({x:610,y:g+16,s:.82,pose:'hands',mood:'happy',look:0});
-  o+=momHug({x:690,y:g+6,s:1.08});
-  o+=heart(560,110,1.2,'#ff6f9f',0)+heart(780,90,1,'#ff9ac0',.8)+heart(660,60,.8,'#ff6f9f',1.5);
+  o+=mom({x:740,y:g+6,s:1.08,pose:'open'});
+  o+=rabbit({x:545,y:g+16,s:.82,pose:'hands',mood:'happy',look:0});
+  o+=heart(600,110,1.2,'#ff6f9f',0)+heart(830,90,1,'#ff9ac0',.8)+heart(700,50,.8,'#ff6f9f',1.5);
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${o}</svg>`;
 }
 function sceneQ1(){
@@ -407,10 +406,9 @@ function sceneQ3(){
   const W=1220,H=372,g=H-50;
   let o=homeBG(W,H,9);
   o+=bear({x:330,y:g,s:.92,pose:'lead',cls:'bob'});
-  o+=mom({x:700,y:g+4,s:.9,pose:'hug'});
-  o+=rabbit({x:630,y:g+12,s:.7,pose:'hands',mood:'happy'});
-  o+=momHug({x:700,y:g+4,s:.9});
-  o+=heart(640,70,1,'#ff6f9f',0)+heart(770,52,.8,'#ff9ac0',.9);
+  o+=mom({x:750,y:g+4,s:.9,pose:'open'});
+  o+=rabbit({x:585,y:g+12,s:.7,pose:'hands',mood:'happy'});
+  o+=heart(660,70,1,'#ff6f9f',0)+heart(800,52,.8,'#ff9ac0',.9);
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${o}</svg>`;
 }
 function sceneQ4(){
